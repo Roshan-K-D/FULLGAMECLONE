@@ -1,0 +1,45 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "World_main.tmx",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "GandalfHardcore Background layers_layer 1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Tited_world.tsx": {
+            "scaleInDock": 3
+        },
+        "World_main.tmx": {
+            "scale": 1,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 593.5,
+                "y": 347.5
+            }
+        }
+    },
+    "last.imagePath": "C:/sonu/roshan_coding/COLLEGE PROJECT/image/GandalfHardcore FREE Platformer Assets/GandalfHardcore Background layers/Normal BG",
+    "map.height": 45,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 45,
+    "openFiles": [
+        "World_main.tmx"
+    ],
+    "project": "World_one.tiled-project",
+    "recentFiles": [
+        "World_main.tmx",
+        "GandalfHardcore Background layers_layer 1.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
